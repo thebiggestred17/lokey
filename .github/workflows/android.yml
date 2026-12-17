@@ -25,7 +25,7 @@ jobs:
         run: chmod +x gradlew
 
       - name: Assemble debug APK
-        run: ./gradlew assembleDebug -x checkReleaseSigning
+        run: ./gradlew assembleDebug -x checkReleaseSigning --refresh-dependencies
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
